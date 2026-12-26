@@ -1,0 +1,7 @@
+# Первая строка перечисляет допустимые ревизии в целых единицах (1 = 1.0).
+versions smelter@1 belt@1 belt@2 inserter@1 inserter@2 power@1 power@2 station@1
+smelter@1 -> belt@1.. inserter@1..
+belt@1 -> inserter@1 power@2
+belt@2 -> inserter@2 power@1
+inserter@2 ! power@2
+station@1 -> belt@2 power@2
